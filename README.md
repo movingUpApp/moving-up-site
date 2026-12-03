@@ -8,7 +8,7 @@ Public pages for the **Moving Up** iPhone app, served with GitHub Pages:
 - `privacy-policy.html`: privacy policy (App Store Connect → Privacy Policy URL)
 - `support.html`: support page (App Store Connect → Support URL)
 
-Other apps have their own folders with `privacy-policy.html` and `support.html`: `wardrope/` (Wardrope), `cure/` (Cure) and `conductor/` (Conductor, which also has its `icon.png`).
+Other apps have their own folders with `privacy-policy.html` and `support.html`: `wardrope/` (Wardrope), `cure/` (Cure), `conductor/` (Conductor) and `stockroom/` (Stockroom). Conductor and Stockroom also have their `icon.png`.
 
 The Moving Up source copies live in the app repo under `docs/`. Edit them there, then copy them here.
 
@@ -31,5 +31,6 @@ The pages update within a minute or two (the Actions tab shows the "pages build 
 | Conductor | https://movingupapp.github.io/moving-up-site/conductor/privacy-policy.html | https://movingupapp.github.io/moving-up-site/conductor/support.html |
 | Cure | https://movingupapp.github.io/moving-up-site/cure/privacy-policy.html | https://movingupapp.github.io/moving-up-site/cure/support.html |
 | Wardrope | https://movingupapp.github.io/moving-up-site/wardrope/privacy-policy.html | https://movingupapp.github.io/moving-up-site/wardrope/support.html |
+| Stockroom | https://movingupapp.github.io/moving-up-site/stockroom/privacy-policy.html | https://movingupapp.github.io/moving-up-site/stockroom/support.html |
 
 **First time only** (already done for this repo): Settings → Pages → Source: *Deploy from a branch*, Branch: `main`, folder `/ (root)`. The repo must be public on a free account.
